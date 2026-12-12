@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#0b1017">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="{{title}}">
+<meta property="og:type" content="website">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{base_url}}img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+{{blocks}}
+<link rel="icon" href="{{root}}img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="{{root}}img/icon.png">
+<link rel="preload" as="font" href="{{root}}fonts/barlow-condensed-latin-800-italic.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}style.css">
+<script src="{{root}}site.js" defer></script>
+</head>
+<body class="page-{{page}}">
+{{sprites}}
+<a class="skip" href="#main">{{skip}}</a>
+<header id="home">
+  <div class="wrap bar">
+    <a class="brand" href="{{home}}"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+    <nav id="nav" aria-label="{{menu}}">
+      <a href="{{home}}" {{nav_home}}>{{index}}</a>
+      <a href="{{anchor}}#tour">{{tour}}</a>
+      <a href="{{anchor}}#guide">{{guide}}</a>
+      <a href="{{support_link}}" {{nav_help}}>{{support}}</a>
+    </nav>
+    <details class="languages">
+      <summary aria-label="{{languages}} · {{language}}"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>{{language}}<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+      <div>{{switches}}</div>
+    </details>
+    <button id="toggle" aria-label="{{menu}}" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<main id="main">
+{{content}}
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="{{home}}"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+      <nav aria-label="Skyline Drone">{{footer}}</nav>
+    </div>
+    <div class="byline"><span>© {{year}} {{developer}}</span><a href="mailto:{{email}}">{{email}}</a></div>
+  </div>
+</footer>
+</body>
+</html>

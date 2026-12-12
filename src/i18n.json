@@ -1,0 +1,52 @@
+{
+  "en": {
+    "dir": "", "language": "English", "languages": "Language", "menu": "Menu", "skip": "Skip to content",
+    "index": "Home", "tour": "World Tour", "guide": "Flight guide", "support": "Support",
+    "privacy": "Privacy Policy", "terms": "Terms of Service", "delete-data": "Account & data deletion", "credits": "Credits",
+    "updated_label": "Updated", "contact": "Contact", "404": "Page not found",
+    "coming": "Coming to Google Play", "get": "Get it on Google Play", "watch": "Watch gameplay",
+    "explore": "Explore cities", "city_count": "12 destinations", "next": "Next destinations", "prev": "Previous destinations",
+    "close": "Close", "included": "Free", "paid": "Full game", "film": "Gameplay preview",
+    "alt_gate": "In-game view of a race gate in", "location": "Paris, France", "first": "First flight",
+    "summary": "Race through 12 cities, master precision landings, and capture landmarks from the sky.",
+    "cities": [
+      ["Paris", "France", "Fly between the legs of the Eiffel Tower, follow the Seine and turn around the Louvre Pyramid."],
+      ["Los Angeles", "United States", "Launch from Griffith Observatory and bank toward the Hollywood Sign with downtown in the distance."],
+      ["Tokyo", "Japan", "Duck under the lantern at Kaminarimon and climb past the rooftops of Asakusa toward Tokyo Tower."],
+      ["Cape Town", "South Africa", "Skim the waterfront below Table Mountain. Look for the violet shortcut on the inside of the marina turn."],
+      ["Venice", "Italy", "Keep low under the Rialto Bridge, then pick the right moment to climb over the next crossing."],
+      ["Rio de Janeiro", "Brazil", "Dive from the ridge to Copacabana and climb back to the statue of Christ the Redeemer."],
+      ["Giza", "Egypt", "Leave the shade of the gallery, pass the Sphinx and line up with the pyramid entrance."],
+      ["Rome", "Italy", "Slip through the Colosseum arcade, thread the Arch of Constantine and climb over the arena rim."],
+      ["Beijing", "China", "Follow the Great Wall, circle the blue roofs of the Temple of Heaven and return to the battlements."],
+      ["Machu Picchu", "Peru", "Climb the terraces and aim for the center opening of the Temple of the Three Windows."],
+      ["Petra", "Jordan", "Trace the canyon to the Treasury and sweep past the stone seats of the theater."],
+      ["Agra", "India", "Start at the Great Gate, follow the reflecting pool and bank around the dome of the Taj Mahal."]
+    ]
+  },
+  "zh-Hans": {
+    "dir": "zh/", "language": "简体中文", "languages": "选择语言", "menu": "菜单", "skip": "跳到正文",
+    "index": "首页", "tour": "世界巡回赛", "guide": "飞行指南", "support": "帮助与支持",
+    "privacy": "隐私政策", "terms": "服务条款", "delete-data": "账号与数据删除", "credits": "制作与鸣谢",
+    "updated_label": "更新日期", "contact": "联系我们", "404": "找不到页面",
+    "coming": "即将登陆 Google Play", "get": "在 Google Play 下载", "watch": "观看实机演示",
+    "explore": "探索城市", "city_count": "12 处目的地", "next": "后面的目的地", "prev": "前面的目的地",
+    "close": "关闭", "included": "免费", "paid": "完整版", "film": "实机演示",
+    "alt_gate": "游戏中的赛道门画面", "location": "法国 · 巴黎", "first": "首次飞行",
+    "summary": "飞越 12 座城市，练习精准着陆，换个角度拍下世界地标。",
+    "cities": [
+      ["巴黎", "法国", "穿过埃菲尔铁塔的塔脚，沿塞纳河疾飞，再绕过卢浮宫的玻璃金字塔。"],
+      ["洛杉矶", "美国", "从格里菲斯天文台起飞，迎着远方的城市天际线，转向好莱坞标志。"],
+      ["东京", "日本", "从雷门的红灯笼下穿过，掠过浅草的屋顶，向东京塔爬升。"],
+      ["开普敦", "南非", "在桌山脚下贴着海面飞行。码头弯道内侧的紫色门是一条捷径。"],
+      ["威尼斯", "意大利", "低空穿过里亚托桥，再抓准时机爬升，越过下一座桥。"],
+      ["里约热内卢", "巴西", "从山脊俯冲至科帕卡巴纳海滩，再爬升至基督救世主像旁。"],
+      ["吉萨", "埃及", "飞出阴凉的回廊，掠过狮身人面像，对准金字塔的入口。"],
+      ["罗马", "意大利", "飞出斗兽场的拱廊，穿过君士坦丁凯旋门，再越过竞技场的外墙。"],
+      ["北京", "中国", "沿长城飞行，绕过天坛的蓝色屋顶，从城垛之间回到城墙上。"],
+      ["马丘比丘", "秘鲁", "沿梯田爬升，瞄准三窗神庙中间的窗口飞过。"],
+      ["佩特拉", "约旦", "沿峡谷飞抵卡兹尼神殿，再从剧场的石阶上方掠过。"],
+      ["阿格拉", "印度", "从大门起飞，沿倒影池前行，侧身绕过泰姬陵的穹顶。"]
+    ]
+  }
+}

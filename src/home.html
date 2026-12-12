@@ -1,0 +1,39 @@
+<section class="hero" aria-labelledby="title">
+  <img class="keyart" src="{{root}}img/paris-flight.webp" alt="" width="1942" height="809" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <div class="copy">
+      <div class="availability"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>{{store}}</div>
+      <h1 id="title">Skyline <span>Drone</span></h1>
+      <p>{{summary}}</p>
+      <div class="actions">
+        <a href="{{root}}flight.mp4" id="watch" class="primary" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>{{watch}}</a>
+        <a href="#tour" class="secondary">{{explore}}<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>{{location}}</div>
+  </div>
+</section>
+<section class="wrap tour" id="tour" aria-labelledby="destinations">
+  <div class="section-head">
+    <h2 id="destinations">{{tour}}</h2>
+    <span class="count">{{city_count}}</span>
+    <div class="pager">
+      <button class="round prev" aria-label="{{prev}}" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="round next" aria-label="{{next}}" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+  <ol id="cities">{{cards}}</ol>
+</section>
+<section class="guide wrap" id="guide" aria-labelledby="how">
+  <h2 id="how">{{guide}}</h2>
+  {{guide_content}}
+</section>
+<dialog id="movie" aria-label="{{film}}">
+  <div class="dialog-top"><strong>{{film}}</strong><button class="round close" aria-label="{{close}}" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <video playsinline controls preload="none" poster="{{root}}img/takeoff.jpg" aria-label="{{film}}"></video>
+</dialog>
+<dialog id="stop" aria-labelledby="destination">
+  <div class="dialog-top"><span class="place-label"></span><button class="round close" aria-label="{{close}}" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <img width="900" height="600" alt="" data-alt="{{alt_gate}}">
+  <div class="caption"><h3 id="destination"></h3><p></p></div>
+</dialog>
