@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Drone</title>
+<meta name="description" content="飛越 12 座城市，練習精準降落，從空中拍下世界各地的地標。">
+<meta name="theme-color" content="#0b1017">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Skyline Drone">
+<meta property="og:type" content="website">
+<meta property="og:description" content="飛越 12 座城市，練習精準降落，從空中拍下世界各地的地標。">
+<meta property="og:image" content="https://minggamecn.github.io/drone-site/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://minggamecn.github.io/drone-site/zh-tw/">
+<meta property="og:url" content="https://minggamecn.github.io/drone-site/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://minggamecn.github.io/drone-site/">
+<link rel="alternate" hreflang="en" href="https://minggamecn.github.io/drone-site/">
+<link rel="alternate" hreflang="de" href="https://minggamecn.github.io/drone-site/de/">
+<link rel="alternate" hreflang="fr" href="https://minggamecn.github.io/drone-site/fr/">
+<link rel="alternate" hreflang="es" href="https://minggamecn.github.io/drone-site/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://minggamecn.github.io/drone-site/pt-br/">
+<link rel="alternate" hreflang="zh-Hans" href="https://minggamecn.github.io/drone-site/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://minggamecn.github.io/drone-site/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://minggamecn.github.io/drone-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://minggamecn.github.io/drone-site/ko/">
+<link rel="icon" href="../img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preload" as="font" href="../fonts/barlow-condensed-latin-800-italic.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
+</head>
+<body class="page-index">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="i-logo" viewBox="0 0 47 32"><path fill="currentColor" stroke="none" d="M0 32 18 0h8L8 32zm13 0L26 9h8L21 32zm13 0 8-14h8l-8 14z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.3a1.25 1.25 0 0 1 1.9-1.1l13.4 7.7a1.26 1.26 0 0 1 0 2.2L6.9 20.8A1.25 1.25 0 0 1 5 19.7z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="m6 8-2-4m14 4 2-4"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M1 18a11 11 0 1 1 22 0ZM6 13a1 1 0 1 0 2 0 1 1 0 0 0-2 0zm10 0a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></symbol>
+</svg>
+<a class="skip" href="#main">跳至主要內容</a>
+<header id="home">
+  <div class="wrap bar">
+    <a class="brand" href="../zh-tw/"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+    <nav id="nav" aria-label="選單">
+      <a href="../zh-tw/" aria-current="page">首頁</a>
+      <a href="#tour">世界巡迴賽</a>
+      <a href="#guide">飛行指南</a>
+      <a href="../zh-tw/support.html" >支援</a>
+    </nav>
+    <details class="languages">
+      <summary aria-label="選擇語言 · 繁體中文"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>繁體中文</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+      <div><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a><a href="../ja/" lang="ja" hreflang="ja">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></div>
+    </details>
+    <button id="toggle" aria-label="選單" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+  <img class="keyart" src="../img/paris-flight.webp" alt="" width="1942" height="809" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <div class="copy">
+      <div class="availability"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>即將在 Google Play 上架</div>
+      <h1 id="title">Skyline <span>Drone</span></h1>
+      <p>飛越 12 座城市，練習精準降落，從空中拍下世界各地的地標。</p>
+      <div class="actions">
+        <a href="../flight.mp4" id="watch" class="primary" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>觀看實機影片</a>
+        <a href="#tour" class="secondary">探索城市<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>法國・巴黎</div>
+  </div>
+</section>
+<section class="wrap tour" id="tour" aria-labelledby="destinations">
+  <div class="section-head">
+    <h2 id="destinations">世界巡迴賽</h2>
+    <span class="count">12 個目的地</span>
+    <div class="pager">
+      <button class="round prev" aria-label="上一組目的地" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="round next" aria-label="下一組目的地" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+  <ol id="cities"><li>
+<a class="city" href="../img/gate-1.jpg" data-price="免費" data-note="從艾菲爾鐵塔的塔腳之間穿過，沿著塞納河疾飛，再繞過羅浮宮的玻璃金字塔。" aria-haspopup="dialog">
+  <span class="scene city-1"></span><span class="num">01</span>
+  <span class="where"><strong>巴黎</strong><span>法國</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-2.jpg" data-price="免費" data-note="從格里斐斯天文台起飛，朝遠方的城市天際線飛去，再轉向好萊塢標誌。" aria-haspopup="dialog">
+  <span class="scene city-2"></span><span class="num">02</span>
+  <span class="where"><strong>洛杉磯</strong><span>美國</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-3.jpg" data-price="免費" data-note="從雷門的大燈籠下方穿過，掠過淺草的屋頂，朝東京鐵塔爬升。" aria-haspopup="dialog">
+  <span class="scene city-3"></span><span class="num">03</span>
+  <span class="where"><strong>東京</strong><span>日本</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-4.jpg" data-price="完整版" data-note="在桌山腳下貼著海面飛行。遊艇碼頭彎道內側的紫色門通往捷徑。" aria-haspopup="dialog">
+  <span class="scene city-4"></span><span class="num">04</span>
+  <span class="where"><strong>開普敦</strong><span>南非</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-5.jpg" data-price="完整版" data-note="低飛穿過里亞托橋，抓準時機爬升，越過下一座橋。" aria-haspopup="dialog">
+  <span class="scene city-5"></span><span class="num">05</span>
+  <span class="where"><strong>威尼斯</strong><span>義大利</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-6.jpg" data-price="完整版" data-note="從山脊俯衝至科帕卡巴納海灘，再爬升至基督救世主像旁。" aria-haspopup="dialog">
+  <span class="scene city-6"></span><span class="num">06</span>
+  <span class="where"><strong>里約熱內盧</strong><span>巴西</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-7.jpg" data-price="完整版" data-note="飛出陰涼的迴廊，掠過人面獅身像，對準金字塔入口。" aria-haspopup="dialog">
+  <span class="scene city-7"></span><span class="num">07</span>
+  <span class="where"><strong>吉薩</strong><span>埃及</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-8.jpg" data-price="完整版" data-note="飛過競技場的拱廊，穿越君士坦丁凱旋門，再爬升越過競技場外牆。" aria-haspopup="dialog">
+  <span class="scene city-8"></span><span class="num">08</span>
+  <span class="where"><strong>羅馬</strong><span>義大利</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-9.jpg" data-price="完整版" data-note="沿著長城飛行，繞過天壇的藍色屋頂，再飛回城垛上方。" aria-haspopup="dialog">
+  <span class="scene city-9"></span><span class="num">09</span>
+  <span class="where"><strong>北京</strong><span>中國</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-10.jpg" data-price="完整版" data-note="沿梯田爬升，瞄準三窗神殿中央的窗口飛過。" aria-haspopup="dialog">
+  <span class="scene city-10"></span><span class="num">10</span>
+  <span class="where"><strong>馬丘比丘</strong><span>秘魯</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-11.jpg" data-price="完整版" data-note="沿峽谷飛抵卡茲尼神殿，再掠過劇場的石階座位。" aria-haspopup="dialog">
+  <span class="scene city-11"></span><span class="num">11</span>
+  <span class="where"><strong>佩特拉</strong><span>約旦</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-12.jpg" data-price="完整版" data-note="從大門起飛，沿著倒影池前進，側身繞過泰姬瑪哈陵的圓頂。" aria-haspopup="dialog">
+  <span class="scene city-12"></span><span class="num">12</span>
+  <span class="where"><strong>阿格拉</strong><span>印度</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li></ol>
+</section>
+<section class="guide wrap" id="guide" aria-labelledby="how">
+  <h2 id="how">飛行指南</h2>
+  <div class="guide-content">
+  <div>
+    <details class="answer" name="guide" open>
+      <summary>熟悉搖桿</summary>
+      <p>從「生涯」的「首次著陸」開始。左搖桿控制升降和轉向，右搖桿控制前後和左右移動。放開兩支搖桿讓無人機懸停，再慢慢降落在 H 標誌上。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>穿越賽道門</summary>
+      <p>從綠色的一側依序穿過賽道門。在「世界巡迴賽」中與四名對手競速三圈，再飛進終點網。「計時賽」可以挑戰自己最佳成績的飛行軌跡，著陸後停止計時。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>從空中拍攝地標</summary>
+      <p>開啟「世界巡迴賽」，選擇「觀光飛行」。巴黎、洛杉磯和東京免費，購買「完整世界巡迴賽」可解鎖其餘九站。選擇城市後點選「探索」，開啟空拍相機，調整雲台角度並構圖。回到機庫，點選「我的照片」即可查看相簿。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>挑選無人機</summary>
+      <p>遊玩即可取得全部 16 款無人機。長直線賽道適合競速號，精準降落可以試試稜鏡號。花費飛行幣前，可先在機庫點選「試飛」。</p>
+    </details>
+    <a class="more" href="support.html">常見問題與技術支援 →</a>
+  </div>
+  <img src="../img/takeoff.jpg" alt="Skyline Drone 中的無人機正飛向艾菲爾鐵塔下的第一道賽道門。" width="960" height="540" loading="lazy">
+</div>
+</section>
+<dialog id="movie" aria-label="遊戲實機影片">
+  <div class="dialog-top"><strong>遊戲實機影片</strong><button class="round close" aria-label="關閉" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <video playsinline controls preload="none" poster="../img/takeoff.jpg" aria-label="遊戲實機影片"></video>
+</dialog>
+<dialog id="stop" aria-labelledby="destination">
+  <div class="dialog-top"><span class="place-label"></span><button class="round close" aria-label="關閉" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <img width="900" height="600" alt="" data-alt="遊戲中{city}的賽道門">
+  <div class="caption"><h3 id="destination"></h3><p></p></div>
+</dialog>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="../zh-tw/"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+      <nav aria-label="Skyline Drone"><a href="../zh-tw/support.html">支援</a>
+<a href="../zh-tw/privacy.html">隱私權政策</a>
+<a href="../zh-tw/terms.html">服務條款</a>
+<a href="../zh-tw/delete-data.html">刪除帳號與資料</a>
+<a href="../zh-tw/credits.html">製作與致謝</a></nav>
+    </div>
+    <div class="byline"><span>© 2026 ming zhu</span><a href="mailto:wdswmz@gmail.com">wdswmz@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>

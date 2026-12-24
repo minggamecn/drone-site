@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Drone</title>
+<meta name="description" content="世界12都市を駆け抜け、狙った場所にぴたりと着陸。空から名所を撮影しよう。">
+<meta name="theme-color" content="#0b1017">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Skyline Drone">
+<meta property="og:type" content="website">
+<meta property="og:description" content="世界12都市を駆け抜け、狙った場所にぴたりと着陸。空から名所を撮影しよう。">
+<meta property="og:image" content="https://minggamecn.github.io/drone-site/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://minggamecn.github.io/drone-site/ja/">
+<meta property="og:url" content="https://minggamecn.github.io/drone-site/ja/">
+<link rel="alternate" hreflang="x-default" href="https://minggamecn.github.io/drone-site/">
+<link rel="alternate" hreflang="en" href="https://minggamecn.github.io/drone-site/">
+<link rel="alternate" hreflang="de" href="https://minggamecn.github.io/drone-site/de/">
+<link rel="alternate" hreflang="fr" href="https://minggamecn.github.io/drone-site/fr/">
+<link rel="alternate" hreflang="es" href="https://minggamecn.github.io/drone-site/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://minggamecn.github.io/drone-site/pt-br/">
+<link rel="alternate" hreflang="zh-Hans" href="https://minggamecn.github.io/drone-site/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://minggamecn.github.io/drone-site/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://minggamecn.github.io/drone-site/ja/">
+<link rel="alternate" hreflang="ko" href="https://minggamecn.github.io/drone-site/ko/">
+<link rel="icon" href="../img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preload" as="font" href="../fonts/barlow-condensed-latin-800-italic.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
+</head>
+<body class="page-index">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="i-logo" viewBox="0 0 47 32"><path fill="currentColor" stroke="none" d="M0 32 18 0h8L8 32zm13 0L26 9h8L21 32zm13 0 8-14h8l-8 14z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.3a1.25 1.25 0 0 1 1.9-1.1l13.4 7.7a1.26 1.26 0 0 1 0 2.2L6.9 20.8A1.25 1.25 0 0 1 5 19.7z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="m6 8-2-4m14 4 2-4"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M1 18a11 11 0 1 1 22 0ZM6 13a1 1 0 1 0 2 0 1 1 0 0 0-2 0zm10 0a1 1 0 1 0 2 0 1 1 0 0 0-2 0z"/></symbol>
+</svg>
+<a class="skip" href="#main">本文へ移動</a>
+<header id="home">
+  <div class="wrap bar">
+    <a class="brand" href="../ja/"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+    <nav id="nav" aria-label="メニュー">
+      <a href="../ja/" aria-current="page">ホーム</a>
+      <a href="#tour">ワールドツアー</a>
+      <a href="#guide">飛行ガイド</a>
+      <a href="../ja/support.html" >サポート</a>
+    </nav>
+    <details class="languages">
+      <summary aria-label="言語を選択 · 日本語"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>日本語</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+      <div><a href="../" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a><a href="../zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../ko/" lang="ko" hreflang="ko">한국어</a></div>
+    </details>
+    <button id="toggle" aria-label="メニュー" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+  <img class="keyart" src="../img/paris-flight.webp" alt="" width="1942" height="809" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <div class="copy">
+      <div class="availability"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>Google Play で近日配信</div>
+      <h1 id="title">Skyline <span>Drone</span></h1>
+      <p>世界12都市を駆け抜け、狙った場所にぴたりと着陸。空から名所を撮影しよう。</p>
+      <div class="actions">
+        <a href="../flight.mp4" id="watch" class="primary" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>プレイ動画を見る</a>
+        <a href="#tour" class="secondary">都市を探索<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>フランス・パリ</div>
+  </div>
+</section>
+<section class="wrap tour" id="tour" aria-labelledby="destinations">
+  <div class="section-head">
+    <h2 id="destinations">ワールドツアー</h2>
+    <span class="count">全12都市</span>
+    <div class="pager">
+      <button class="round prev" aria-label="前の目的地" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="round next" aria-label="次の目的地" aria-controls="cities"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+  <ol id="cities"><li>
+<a class="city" href="../img/gate-1.jpg" data-price="無料" data-note="エッフェル塔の脚の間を抜け、セーヌ川に沿って飛び、ルーヴル美術館のガラスのピラミッドを回り込もう。" aria-haspopup="dialog">
+  <span class="scene city-1"></span><span class="num">01</span>
+  <span class="where"><strong>パリ</strong><span>フランス</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-2.jpg" data-price="無料" data-note="グリフィス天文台を飛び立ち、遠くに街並みを眺めながらハリウッドサインへ旋回しよう。" aria-haspopup="dialog">
+  <span class="scene city-2"></span><span class="num">02</span>
+  <span class="where"><strong>ロサンゼルス</strong><span>アメリカ</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-3.jpg" data-price="無料" data-note="雷門の大提灯の下をくぐり、浅草の屋根を越えて東京タワーに向かって上昇しよう。" aria-haspopup="dialog">
+  <span class="scene city-3"></span><span class="num">03</span>
+  <span class="where"><strong>東京</strong><span>日本</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-4.jpg" data-price="完全版" data-note="テーブルマウンテンの麓で海面すれすれを飛ぼう。マリーナのカーブの内側に紫の近道がある。" aria-haspopup="dialog">
+  <span class="scene city-4"></span><span class="num">04</span>
+  <span class="where"><strong>ケープタウン</strong><span>南アフリカ</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-5.jpg" data-price="完全版" data-note="リアルト橋の下を低空で抜け、タイミングよく上昇して次の橋を飛び越えよう。" aria-haspopup="dialog">
+  <span class="scene city-5"></span><span class="num">05</span>
+  <span class="where"><strong>ヴェネツィア</strong><span>イタリア</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-6.jpg" data-price="完全版" data-note="尾根からコパカバーナへ急降下し、コルコバードのキリスト像まで再び上昇しよう。" aria-haspopup="dialog">
+  <span class="scene city-6"></span><span class="num">06</span>
+  <span class="where"><strong>リオデジャネイロ</strong><span>ブラジル</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-7.jpg" data-price="完全版" data-note="回廊の日陰を抜け、スフィンクスを通り過ぎたらピラミッドの入り口に照準を合わせよう。" aria-haspopup="dialog">
+  <span class="scene city-7"></span><span class="num">07</span>
+  <span class="where"><strong>ギザ</strong><span>エジプト</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-8.jpg" data-price="完全版" data-note="コロッセオの回廊を抜け、コンスタンティヌスの凱旋門をくぐって闘技場の外壁を越えよう。" aria-haspopup="dialog">
+  <span class="scene city-8"></span><span class="num">08</span>
+  <span class="where"><strong>ローマ</strong><span>イタリア</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-9.jpg" data-price="完全版" data-note="万里の長城に沿って飛び、天壇の青い屋根を回って城壁に戻ろう。" aria-haspopup="dialog">
+  <span class="scene city-9"></span><span class="num">09</span>
+  <span class="where"><strong>北京</strong><span>中国</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-10.jpg" data-price="完全版" data-note="段々畑に沿って上昇し、三つの窓の神殿の中央の窓を狙おう。" aria-haspopup="dialog">
+  <span class="scene city-10"></span><span class="num">10</span>
+  <span class="where"><strong>マチュピチュ</strong><span>ペルー</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-11.jpg" data-price="完全版" data-note="峡谷をたどって宝物殿に向かい、劇場の石造りの客席をかすめて飛ぼう。" aria-haspopup="dialog">
+  <span class="scene city-11"></span><span class="num">11</span>
+  <span class="where"><strong>ペトラ</strong><span>ヨルダン</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li>
+<li>
+<a class="city" href="../img/gate-12.jpg" data-price="完全版" data-note="大門から水路に沿って飛び、タージ・マハルのドームを回り込もう。" aria-haspopup="dialog">
+  <span class="scene city-12"></span><span class="num">12</span>
+  <span class="where"><strong>アグラ</strong><span>インド</span></span>
+  <svg class="icon" aria-hidden="true"><use href="#i-diagonal"></use></svg>
+</a>
+</li></ol>
+</section>
+<section class="guide wrap" id="guide" aria-labelledby="how">
+  <h2 id="how">飛行ガイド</h2>
+  <div class="guide-content">
+  <div>
+    <details class="answer" name="guide" open>
+      <summary>スティックの操作を覚える</summary>
+      <p>「キャリア」の「初めての着陸」から始めよう。左スティックで上昇・下降と旋回、右スティックで前後左右に移動。両方から手を離すとホバリングするので、Hの上でゆっくり降下しよう。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>ゲートをくぐってレースに挑戦</summary>
+      <p>各ゲートは緑色の側から通過しよう。「ワールドツアー」ではライバル4機と3周を競い、ゴールネットに飛び込もう。「タイムアタック」では自己ベストのゴーストと競い、着陸するとタイマーが止まるよ。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>空から写真を撮る</summary>
+      <p>「ワールドツアー」で「観光飛行」を選ぼう。パリ、ロサンゼルス、東京は無料。「ワールドツアー完全版」でさらに9都市が加わるよ。都市を選んで「探索」をタップし、機体カメラのジンバルを傾けて構図を決めよう。アルバムは格納庫の「マイフォト」で確認できるよ。</p>
+    </details>
+    <details class="answer" name="guide">
+      <summary>ドローンを選ぶ</summary>
+      <p>全16機をプレイで入手できるよ。長い直線にはレーサー、精密な着陸にはプリズムがおすすめ。フライトクレジットを使う前に、格納庫で「試験飛行」をタップしてみよう。</p>
+    </details>
+    <a class="more" href="support.html">よくある質問とサポート →</a>
+  </div>
+  <img src="../img/takeoff.jpg" alt="Skyline Droneで、エッフェル塔の下にある最初のレースゲートに近づくドローン。" width="960" height="540" loading="lazy">
+</div>
+</section>
+<dialog id="movie" aria-label="プレイ動画">
+  <div class="dialog-top"><strong>プレイ動画</strong><button class="round close" aria-label="閉じる" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <video playsinline controls preload="none" poster="../img/takeoff.jpg" aria-label="プレイ動画"></video>
+</dialog>
+<dialog id="stop" aria-labelledby="destination">
+  <div class="dialog-top"><span class="place-label"></span><button class="round close" aria-label="閉じる" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <img width="900" height="600" alt="" data-alt="ゲーム内の{city}のレースゲート">
+  <div class="caption"><h3 id="destination"></h3><p></p></div>
+</dialog>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="../ja/"><svg aria-hidden="true"><use href="#i-logo"/></svg>Skyline Drone</a>
+      <nav aria-label="Skyline Drone"><a href="../ja/support.html">サポート</a>
+<a href="../ja/privacy.html">プライバシーポリシー</a>
+<a href="../ja/terms.html">利用規約</a>
+<a href="../ja/delete-data.html">アカウントとデータの削除</a>
+<a href="../ja/credits.html">クレジット</a></nav>
+    </div>
+    <div class="byline"><span>© 2026 ming zhu</span><a href="mailto:wdswmz@gmail.com">wdswmz@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>

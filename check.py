@@ -1,6 +1,5 @@
 """Check all local links, language variants, anchors and assets in the generated site."""
 from html.parser import HTMLParser
-from pathlib import Path
 import re
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
@@ -12,6 +11,11 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.links = []
+        self.lang = None
+        self.canonical = None
+        self.alternates = {}
+        self.switches = {}
+        self.current = []
         self.ids = set()
         self.headings = 0
         source = path.read_text('utf-8')
@@ -21,6 +25,22 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == 'html':
+            self.lang = values['lang']
+        if tag == 'link' and values.get('rel') == 'canonical':
+            self.canonical = values['href']
+        if 'hreflang' in values:
+            code = values['hreflang']
+            if tag == 'a':
+                assert values['lang'] == code
+                urls = self.switches
+                if values.get('aria-current') == 'true':
+                    self.current.append(code)
+            else:
+                assert tag == 'link' and values['rel'] == 'alternate'
+                urls = self.alternates
+            assert code not in urls, code
+            urls[code] = values['href']
         for name in ('href', 'src', 'poster'):
             if values.get(name):
                 self.links.append(values[name])
@@ -38,6 +58,17 @@ def main():
     sitemap = ElementTree.parse(DOCS / 'sitemap.xml')
     assert {node.text for node in sitemap.findall('.//{*}loc')} == expected
     assert len(pages) == len(expected) + 1
+    for section in (*PAGES, '404'):
+        missing = section == '404'
+        targets = {code: BASE + url(code, 'index' if missing else section) for code in LANGS}
+        for lang in ('en',) if missing else LANGS:
+            name = LANGS[lang]['dir'] + section + '.html'
+            page = pages[name]
+            assert page.lang == lang and page.current == [lang], name
+            assert page.canonical == (None if missing else targets[lang]), name
+            alternates = {} if missing else {**targets, 'x-default': targets['en']}
+            assert page.alternates == alternates, name
+            assert {k: urljoin(BASE + name, v) for k, v in page.switches.items()} == targets, name
     for name, page in pages.items():
         for link in page.links:
             absolute = urljoin(BASE + name, link)

@@ -78,7 +78,7 @@
     const name = city.querySelector('strong').textContent;
     const image = stop.querySelector('img');
     image.src = city.href;
-    image.alt = image.dataset.alt + ' ' + name;
+    image.alt = image.dataset.alt.replace('{city}', name);
     $('#destination').textContent = name;
     $('.place-label').textContent = [city.querySelector('.num').textContent,
       city.querySelector('.where span').textContent, city.dataset.price].join('  /  ');

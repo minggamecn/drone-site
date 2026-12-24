@@ -35,6 +35,18 @@ def url(lang, page):
     return LANGS[lang]['dir'] + ('' if page == 'index' else page + '.html')
 
 
+def display_date(lang):
+    if lang in ('zh-Hans', 'zh-Hant'):
+        return f'{DATE.year} 年 {DATE.month} 月 {DATE.day} 日'
+    if lang == 'ja':
+        return f'{DATE.year}年{DATE.month}月{DATE.day}日'
+    if lang == 'ko':
+        return f'{DATE.year}년 {DATE.month}월 {DATE.day}일'
+    if lang == 'en':
+        return f'{DATE:%B} {DATE.day}, {DATE.year}'
+    return DATE.strftime('%d.%m.%Y' if lang == 'de' else '%d/%m/%Y')
+
+
 def icon(key):
     return f'<svg class="icon" aria-hidden="true"><use href="#i-{key}"></use></svg>'
 
@@ -85,8 +97,7 @@ def build_page(lang, page):
     if play and not play.startswith('https://play.google.com/store/apps/details?id=' + CONFIG['app_id']):
         raise ValueError('Check the Google Play URL against app_id')
     play_label = f'<a href="{escape(play)}">{words["get"]} ↗</a>' if play else words['coming']
-    updated = (f'{DATE.year} 年 {DATE.month} 月 {DATE.day} 日' if lang == 'zh-Hans'
-               else f'{DATE:%B} {DATE.day}, {DATE.year}')
+    updated = display_date(lang)
     values = {**CONFIG, **words, 'title': escape(title), 'lang': lang, 'page': page,
               'root': root, 'home': home, 'anchor': anchor, 'year': DATE.year,
               'support_link': root + url(lang, 'support'), 'blocks': '\n'.join(heads),
@@ -101,6 +112,15 @@ def build_page(lang, page):
         body = read('home.html')
     else:
         summary, content = read(f'{lang}/{page}.html').split('\n', 1)
+        if missing:
+            # GitHub Pages serves a single 404 at any depth, including localized paths.
+            links = [
+                f'<li lang="{code}">{labels["404"]} · '
+                f'<a href="{root}{url(code, "index")}">{labels["index"]}</a> · '
+                f'<a href="{root}{url(code, "support")}">{labels["support"]}</a></li>'
+                for code, labels in LANGS.items() if code != lang
+            ]
+            content += '\n<ul class="recovery">\n' + '\n'.join(links) + '\n</ul>'
         values['title_text'] = escape(words[page])
         values['description'] = escape(summary)
         values['article'] = render(content, values)
@@ -116,7 +136,9 @@ def main():
     if not BASE.startswith('https://') or not BASE.endswith('/'):
         raise ValueError('base_url must be an HTTPS directory ending in /')
     urls = []
-    for lang in LANGS:
+    for lang, labels in LANGS.items():
+        if labels.keys() != LANGS['en'].keys() or '{city}' not in labels['alt_gate']:
+            raise ValueError(f'Check translated labels and city image text for {lang}')
         for page in PAGES:
             build_page(lang, page)
             urls.append(f'  <url><loc>{BASE}{url(lang, page)}</loc></url>')

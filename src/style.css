@@ -4,7 +4,12 @@
 :root{color-scheme:dark;--bg:#0b0f16;--panel:#131b26;--lime:#dcfc5a;--ink:#f7f9ff;--muted:#adb7c6;--line:#29313d;--gap:18px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding:22px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,"Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:lang(zh-Hans){--local-font:"PingFang SC","Microsoft YaHei",sans-serif}
+:lang(zh-Hant){--local-font:"PingFang TC","Microsoft JhengHei",sans-serif}
+:lang(ja){--local-font:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
+:lang(ko){--local-font:"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+:is(body,.languages a,.recovery li):is(:lang(zh),:lang(ja),:lang(ko)){font-family:Inter,Arial,var(--local-font)}
 body:has(dialog[open]){overflow:hidden}
 h1,h2,h3,p,ol,ul{margin:0}
 a{color:inherit;text-decoration:none}
@@ -32,10 +37,10 @@ nav a:hover,nav [aria-current],.languages summary:hover,.languages a:hover,.lang
 .bar nav a{display:grid;align-items:center;position:relative}
 .bar nav [aria-current]:after{content:"";height:3px;position:absolute;inset:auto 0 -1px;background:var(--lime)}
 .languages{position:relative}
-.languages summary{gap:10px;font-size:.875rem;font-weight:550;min-height:44px}
+.languages summary{gap:10px;font-size:.875rem;font-weight:550;min-height:44px;white-space:nowrap}
 .languages .icon:last-child{width:15px;stroke-width:2.3}
 .languages[open] .icon:last-child{transform:rotate(180deg)}
-.languages div{position:absolute;right:0;top:calc(100% + 6px);background:var(--panel);padding:6px;border:1px solid #343d49;box-shadow:0 12px 48px #0007;border-radius:10px;min-width:158px}
+.languages div{position:absolute;right:0;top:calc(100% + 6px);background:var(--panel);padding:6px;border:1px solid #343d49;box-shadow:0 12px 48px #0007;border-radius:10px;width:max-content;min-width:184px;max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
 .languages a{display:block;border-radius:6px;padding:10px 14px;font-size:.9rem}
 .languages a:hover{background:#ffffff0c}
 #toggle{display:none}
@@ -127,7 +132,9 @@ article.wrap{max-width:780px;margin-block:58px 88px;min-height:54vh}
 .doc-head{border-bottom:1px solid var(--line);padding-bottom:30px;margin-bottom:32px}
 .back{display:inline-flex;font-size:.9rem;gap:10px;margin-bottom:26px;font-weight:640}
 .back .icon{width:16px}
-article h1{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;text-wrap:balance}
+article h1{font-size:clamp(3rem,6vw,5rem);line-height:1.06;letter-spacing:-.01em;text-wrap:balance;hyphens:auto;overflow-wrap:anywhere}
+article:lang(de) h1{font-size:clamp(1.75rem,8.8vw,4.75rem)}
+.recovery{margin-top:24px}
 .date{font-size:.85rem;color:var(--muted);margin-top:18px}
 .body{font-size:1.025rem;color:#c9d1de;line-height:1.8;overflow-wrap:anywhere}
 .body h2{display:block;color:var(--ink);font:700 1.4rem/1.3 Inter,sans-serif;letter-spacing:-.025em;text-transform:none;margin:38px 0 12px}
@@ -140,12 +147,13 @@ article h1{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;te
 .body a:hover{text-decoration-color:currentColor}
 .body .highlight{border-left:3px solid var(--lime);padding:18px 24px;background:var(--panel);margin:24px 0}
 .body code{font-size:.9em}
-:lang(zh) :is(article h1,section h2,.city strong,.caption h3){font-family:Inter,"Microsoft YaHei",sans-serif;font-style:normal;line-height:1.24}
-:lang(zh) section h2{font-size:clamp(1.8rem,2.6vw,2.4rem)}
-:lang(zh) .city strong{font-size:1.52rem}
-:lang(zh) article h1{font-size:clamp(2rem,4vw,3.5rem)}
-:lang(zh) .copy p{max-width:19em}
-:lang(zh) .availability{letter-spacing:.06em;font-size:.85rem}
+html:is(:lang(zh),:lang(ja),:lang(ko)) :is(article h1,section h2,.city strong,.caption h3){font-family:Inter,var(--local-font);font-style:normal;line-height:1.24}
+html:is(:lang(zh),:lang(ja),:lang(ko)) section h2{font-size:clamp(1.45rem,6vw,2.1rem)}
+html:is(:lang(zh),:lang(ja),:lang(ko)) .city strong{font-size:1.4rem}
+html:is(:lang(zh),:lang(ja),:lang(ko)) article h1{font-size:clamp(2rem,4vw,3.5rem)}
+html:is(:lang(zh),:lang(ja),:lang(ko)) .copy p{max-width:21em}
+html:is(:lang(zh),:lang(ja),:lang(ko)) .availability{letter-spacing:.06em;font-size:.85rem}
+html:lang(ko) :is(h1,h2,p,summary){word-break:keep-all;overflow-wrap:anywhere}
 @media(min-width:1825px){
  .hero-inner{min-height:41.6vw}
  .copy{width:540px}
@@ -180,7 +188,7 @@ article h1{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;te
 }
 @media(max-width:760px){
  .bar{height:auto;min-height:62px;flex-wrap:wrap;gap:0 18px;padding-block:4px}
- .bar nav{order:3;flex-basis:100%;justify-content:space-between;padding:0 0 9px;font-size:.82rem;gap:7px}
+ .bar nav{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:space-between;padding:0 0 9px;font-size:.82rem;gap:7px}
  .bar nav a{padding:7px 0}
  .languages{margin-left:auto}
  .js #toggle{display:grid;place-items:center;min-height:44px;width:30px}
@@ -228,7 +236,7 @@ article h1{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;te
  .hero-inner{padding-top:46vw;padding-bottom:26px}
  .hero:before{background:linear-gradient(0deg,var(--bg),transparent 47%),linear-gradient(30deg,#080f1edb 2%,transparent 53%)}
  .actions{gap:11px}
- .actions a{padding:0 14px;font-size:clamp(.77rem,3.25vw,.9rem)}
+ .actions a{padding:6px 10px;font-size:clamp(.77rem,3.25vw,.9rem);white-space:normal;text-align:center;text-wrap:balance}
  .actions .primary{flex:1.12}
  .actions .secondary{flex:1}
  .section-head h2,.guide h2{font-size:2rem;gap:13px}
@@ -239,9 +247,14 @@ article h1{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.01em;te
  .body h2{font-size:1.23rem}
  .byline{flex-wrap:wrap;gap:8px}
 }
+@media(max-width:440px){
+ .languages:lang(pt) summary span{display:none}
+}
 @media(max-width:370px){
- .languages .icon:first-child{display:none}
+ .languages summary span{display:none}
  .bar{column-gap:9px}
+ article h1{font-size:13vw}
+ .section-head h2{font-size:1.7rem}
  .actions a{padding:0 7px;gap:5px}
  .actions .icon{width:16px}
 }
