@@ -1,6 +1,6 @@
 # Skyline Drone
 
-The public game site for Android package `com.mz.drone`. English is at the root, and Simplified Chinese is under `/zh/`. Every policy is a static HTML page that works without JavaScript. GitHub Pages serves the committed `docs/` directory on `main`.
+The public site for Skyline Drone on Android, iPhone and iPad (`com.mz.drone`). English is at the root, and Simplified Chinese is under `/zh/`. Every policy is a static HTML page that works without JavaScript. GitHub Pages serves the committed `docs/` directory on `main`.
 
 | Page | English | 简体中文 |
 | --- | --- | --- |
