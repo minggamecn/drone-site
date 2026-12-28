@@ -29,11 +29,11 @@ python -m http.server 8000 --bind 127.0.0.1 --directory docs
 Open <http://127.0.0.1:8000/>. The error page uses the configured production path because servers can return it from any nested URL.
 
 - `src/site.json` controls contact information, Android package ID, the policy date and the public base URL. Keep the trailing slash.
-- Leave `play_url` empty before launch. Once the store listing is public, set it to `https://play.google.com/store/apps/details?id=com.mz.drone` and rebuild. All languages will show the download link.
+- `app_store_url` and `play_url` set the download links on every home page. The App Store link leaves out the country code so Apple can open each visitor’s own storefront.
 - Shared markup and interactions live under `src/`. Edit city text, labels and public directories in `src/i18n.json`. Each language key has a matching source directory, such as `src/pt-BR/`, for the flight guide and articles. The first line of each article is its search description. Use `{{root}}` for shared assets and keep `{city}` in the race gate image description.
 - Rebuild and commit the sources and `docs/` together. The build preserves assets under `docs/img/`, `docs/fonts/` and `docs/flight.mp4`. The video is loaded only when requested.
 - When features, SDKs or data practices change, review all language versions of the policies and update the date in `src/site.json`.
 
 ## Media
 
-The World Tour cards use the game's original postcard atlases. Race gate views and preview footage come from the web build of Skyline Drone with the HUD hidden. The 18-second preview uses the game’s race music. The header mark follows the Android launcher icon. The [cover art](ARTWORK.md) has a separate social sharing image. Font licenses ship next to the locally hosted fonts.
+The World Tour cards use the game's original postcard atlases. Race gate views and preview footage come from the web build of Skyline Drone with the HUD hidden. The 18-second preview uses the game’s race music. The header mark follows the Android launcher icon. The [cover art](ARTWORK.md) has a separate social sharing image. The store badges in `docs/img/badges/` are the official localized artwork from [Apple](https://toolbox.marketingtools.apple.com/) and [Google Play](https://play.google.com/intl/en_us/badges/), with the transparent margin trimmed from the Google Play files. Replace them only with official files. Font licenses ship next to the locally hosted fonts.

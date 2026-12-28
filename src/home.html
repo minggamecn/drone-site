@@ -2,9 +2,12 @@
   <img class="keyart" src="{{root}}img/paris-flight.webp" alt="" width="1942" height="809" fetchpriority="high">
   <div class="wrap hero-inner">
     <div class="copy">
-      <div class="availability"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>{{store}}</div>
       <h1 id="title">Skyline <span>Drone</span></h1>
       <p>{{summary}}</p>
+      <div class="stores">
+        <a href="{{app_store_url}}"><img src="{{root}}img/badges/app-store-{{lang}}.svg" alt="{{get_app}}" height="48"></a>
+        <a href="{{play_url}}"><img src="{{root}}img/badges/google-play-{{lang}}.png" alt="{{get_play}}" height="48"></a>
+      </div>
       <div class="actions">
         <a href="{{root}}flight.mp4" id="watch" class="primary" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>{{watch}}</a>
         <a href="#tour" class="secondary">{{explore}}<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>

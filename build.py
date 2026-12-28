@@ -93,15 +93,12 @@ def build_page(lang, page):
         target = root + url(lang, name)
         current = ' aria-current="page"' if name == page else ''
         footer.append(f'<a href="{target}"{current}>{words[name]}</a>')
-    play = CONFIG['play_url']
-    if play and not play.startswith('https://play.google.com/store/apps/details?id=' + CONFIG['app_id']):
-        raise ValueError('Check the Google Play URL against app_id')
-    play_label = f'<a href="{escape(play)}">{words["get"]} ↗</a>' if play else words['coming']
     updated = display_date(lang)
     values = {**CONFIG, **words, 'title': escape(title), 'lang': lang, 'page': page,
               'root': root, 'home': home, 'anchor': anchor, 'year': DATE.year,
               'support_link': root + url(lang, 'support'), 'blocks': '\n'.join(heads),
-              'switches': ''.join(switches), 'footer': '\n'.join(footer), 'store': play_label,
+              'switches': ''.join(switches), 'footer': '\n'.join(footer),
+              'store_notice': f'<p class="trademarks">{words["trademarks"]}</p>' if page == 'index' else '',
               'sprites': read('icons.svg'), 'display_date': updated,
               'nav_home': 'aria-current="page"' if page == 'index' else '',
               'nav_help': 'aria-current="page"' if page == 'support' else ''}
@@ -135,6 +132,10 @@ def build_page(lang, page):
 def main():
     if not BASE.startswith('https://') or not BASE.endswith('/'):
         raise ValueError('base_url must be an HTTPS directory ending in /')
+    if CONFIG['play_url'] != 'https://play.google.com/store/apps/details?id=' + CONFIG['app_id']:
+        raise ValueError('Check the Google Play URL against app_id')
+    if not re.fullmatch(r'https://apps\.apple\.com/app/id\d+', CONFIG['app_store_url']):
+        raise ValueError('Use the App Store URL without a country code')
     urls = []
     for lang, labels in LANGS.items():
         if labels.keys() != LANGS['en'].keys() or '{city}' not in labels['alt_gate']:

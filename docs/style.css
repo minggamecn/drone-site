@@ -24,7 +24,7 @@ img,video,svg{display:block;max-width:100%}
 .skip{position:absolute;z-index:9;left:10px;top:-100px;padding:8px;color:var(--bg);background:var(--lime)}
 .skip:focus{top:8px}
 header{position:relative;z-index:5;border-bottom:1px solid #ffffff12;background:#090e15}
-.bar,.brand,nav,.languages summary,.actions,.availability,.location,.section-head,.pager,.dialog-top,.foot,.byline,.back{display:flex;align-items:center}
+.bar,.brand,nav,.languages summary,.actions,.stores,.location,.section-head,.pager,.dialog-top,.foot,.byline,.back{display:flex;align-items:center}
 .bar,.foot,.byline,.dialog-top{justify-content:space-between}
 .bar{height:74px;gap:20px}
 .brand,h1,h2,.city strong,.caption h3{font:italic 800 1.75rem/1 Barlow,"Arial Narrow",sans-serif;text-transform:uppercase}
@@ -50,14 +50,15 @@ nav a:hover,nav [aria-current],.languages summary:hover,.languages a:hover,.lang
 .hero:before{content:"";z-index:-1;background:linear-gradient(90deg,#070e1bef 0%,#080f20c7 16%,#080e1b6b 33%,transparent 54%),linear-gradient(0deg,#0b0f16 0%,#0b0f165c 13%,transparent 34%)}
 .hero-inner{min-height:clamp(550px,42.8vw,780px);position:relative;display:flex;align-items:center;padding-block:50px 60px}
 .copy{width:min(41%,520px)}
-.availability,.location,.place-label{font-size:.72rem;line-height:1.4;font-weight:730;letter-spacing:.143em;text-transform:uppercase;gap:10px}
-.availability{color:var(--lime);margin-bottom:20px}
-.availability .icon{width:23px;height:23px}
-.availability a:hover{text-decoration:underline}
+.location,.place-label{font-size:.72rem;line-height:1.4;font-weight:730;letter-spacing:.143em;text-transform:uppercase;gap:10px}
 .hero h1{font-size:clamp(6rem,9.1vw,10rem);line-height:.81;letter-spacing:-.024em;font-weight:900;transform:scaleX(1.09);transform-origin:left;margin:0 0 24px -.012em}
 .hero h1 span{display:block;color:var(--lime)}
 .copy p{font-size:clamp(1.02rem,1.24vw,1.28rem);line-height:1.57;max-width:25em;color:#e4e9f3;text-wrap:pretty;text-shadow:0 1px 6px #050a12}
-.actions{margin-top:30px;gap:16px}
+.stores{margin-top:28px;gap:14px;flex-wrap:wrap}
+.stores a{transition:transform .22s}
+.stores a:hover{transform:translateY(-2px)}
+.stores img{height:48px;width:auto}
+.actions{margin-top:20px;gap:16px}
 .actions a,.primary{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 23px;border-radius:7px;font-size:.93rem;line-height:1.25;font-weight:710;white-space:nowrap;transition:background .22s,transform .22s,border-color .22s}
 .primary{background:var(--lime);color:#10150c}
 .primary:hover{background:#ebff97;transform:translateY(-2px)}
@@ -128,6 +129,7 @@ footer{background:#080c12;border-top:1px solid var(--line);padding:38px 0 26px}
 .foot{gap:26px;flex-wrap:wrap}
 .foot nav{gap:16px 28px;flex-wrap:wrap;font-size:.83rem}
 .byline{border-top:1px solid var(--line);margin-top:26px;padding-top:22px;color:#9aa7b9;font-size:.82rem}
+.trademarks{margin-top:14px;color:#9aa7b9;font-size:.75rem}
 article.wrap{max-width:780px;margin-block:58px 88px;min-height:54vh}
 .doc-head{border-bottom:1px solid var(--line);padding-bottom:30px;margin-bottom:32px}
 .back{display:inline-flex;font-size:.9rem;gap:10px;margin-bottom:26px;font-weight:640}
@@ -152,7 +154,6 @@ html:is(:lang(zh),:lang(ja),:lang(ko)) section h2{font-size:clamp(1.45rem,6vw,2.
 html:is(:lang(zh),:lang(ja),:lang(ko)) .city strong{font-size:1.4rem}
 html:is(:lang(zh),:lang(ja),:lang(ko)) article h1{font-size:clamp(2rem,4vw,3.5rem)}
 html:is(:lang(zh),:lang(ja),:lang(ko)) .copy p{max-width:21em}
-html:is(:lang(zh),:lang(ja),:lang(ko)) .availability{letter-spacing:.06em;font-size:.85rem}
 html:lang(ko) :is(h1,h2,p,summary){word-break:keep-all;overflow-wrap:anywhere}
 @media(min-width:1825px){
  .hero-inner{min-height:41.6vw}
@@ -179,7 +180,8 @@ html:lang(ko) :is(h1,h2,p,summary){word-break:keep-all;overflow-wrap:anywhere}
  .hero h1{font-size:5.25rem}
  .copy{width:48%}
  .copy p{font-size:1rem}
- .actions{gap:10px;margin-top:22px}
+ .stores{gap:10px;margin-top:22px}
+ .actions{gap:10px;margin-top:16px}
  .actions a{padding:0 13px;font-size:.82rem;gap:7px;min-height:47px}
  .location{bottom:30px}
  .guide-content{grid-template-columns:1fr 1fr;gap:4%}
@@ -205,8 +207,6 @@ html:lang(ko) :is(h1,h2,p,summary){word-break:keep-all;overflow-wrap:anywhere}
  .hero:before{background:linear-gradient(0deg,var(--bg),transparent 53%),linear-gradient(90deg,#091122a6,transparent 62%);height:clamp(258px,71vw,512px)}
  .location{display:none}
  .copy{width:100%}
- .availability{margin-bottom:16px;font-size:.65rem;text-shadow:0 1px 5px #000;gap:7px}
- .availability .icon{width:19px}
  .hero h1{font-size:min(15.1vw,6.5rem);margin-bottom:18px}
  .hero h1 span{display:inline}
  .copy p{max-width:30em;font-size:.975rem}
@@ -251,6 +251,8 @@ html:lang(ko) :is(h1,h2,p,summary){word-break:keep-all;overflow-wrap:anywhere}
  .languages:lang(pt) summary span{display:none}
 }
 @media(max-width:370px){
+ .stores{gap:8px}
+ .stores img{height:42px}
  .languages summary span{display:none}
  .bar{column-gap:9px}
  article h1{font-size:13vw}

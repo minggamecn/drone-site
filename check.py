@@ -4,7 +4,7 @@ import re
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
 
-from build import BASE, DOCS, LANGS, PAGES, url
+from build import BASE, CONFIG, DOCS, LANGS, PAGES, url
 
 
 class Page(HTMLParser):
@@ -68,6 +68,8 @@ def main():
             assert page.canonical == (None if missing else targets[lang]), name
             alternates = {} if missing else {**targets, 'x-default': targets['en']}
             assert page.alternates == alternates, name
+            if section == 'index':
+                assert {CONFIG['app_store_url'], CONFIG['play_url']} <= set(page.links), name
             assert {k: urljoin(BASE + name, v) for k, v in page.switches.items()} == targets, name
     for name, page in pages.items():
         for link in page.links:
